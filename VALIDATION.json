@@ -1,0 +1,32 @@
+{
+  "validation_date": "2026-12-12",
+  "regression_tests_passed": 29,
+  "notebook_parity": {
+    "passages_checked": 56,
+    "titles_and_bodies": true,
+    "query_preprocessing": true,
+    "matrix": true,
+    "ranking_and_scores": true,
+    "highlight_spans": true
+  },
+  "index": {
+    "passages": 56,
+    "terms": 686,
+    "nonzero_weights": 2261
+  },
+  "services": "Gemini and dialect responses mocked in UI tests; actual MSA morphology resources used",
+  "live_gemini_calls": 0,
+  "new_accuracy_evaluation": false,
+  "notebook_modified": false,
+  "local_python": "3.12",
+  "deployment_python": "3.11",
+  "limits": "Cloud build and account authentication not performed. Equivalent-number guard is an app-only improvement; strict numeric-string validator in notebook is unchanged.",
+  "local_package_versions": {
+    "camel-tools": "1.6.0",
+    "streamlit": "1.68.0",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "google-genai": "2.34.0"
+  }
+}

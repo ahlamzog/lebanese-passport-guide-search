@@ -1,0 +1,15 @@
+{
+  "notebook": "Arabic_Smart_Search_Lebanese_Passports_Final(1).ipynb",
+  "notebook_sha256": "50f6e6ced692f2fbf5632c64a6b454478e96ef4bf1bf4bd3b07a0b642d2b1203",
+  "passages": 56,
+  "shape": [
+    56,
+    686
+  ],
+  "single_preprocessing_pipeline": "D3 clitic segmentation + core lemmatization",
+  "same_preprocessing_and_retrieval": true,
+  "quantity_guard": "app-only-equivalence-fix-v2",
+  "notebook_modified": false,
+  "evaluation_questions_in_app": false,
+  "accuracy_evaluation_performed_for_app": false
+}

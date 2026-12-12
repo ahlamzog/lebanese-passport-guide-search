@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.68.0
+camel-tools==1.6.0
+camel-kenlm==2026.2.7
+google-genai==2.34.0
+scikit-learn==1.9.0
+torch==2.9.1+cpu
+transformers>=4.44,<5
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
