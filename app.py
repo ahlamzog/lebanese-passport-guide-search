@@ -224,3 +224,10 @@ if "result" in st.session_state:
                     st.markdown(source_html(hit), unsafe_allow_html=True)
             st.link_button("Official source / المصدر الرسمي", hit["source_url"])
             st.divider()
+
+st.divider()
+st.markdown(
+    "[![Developed by Ahlam Al Zoghbi]"
+    "(https://img.shields.io/badge/Developed%20by-Ahlam%20Al%20Zoghbi-006b36?logo=github&logoColor=white)]"
+    "(https://github.com/ahlamzog)"
+)
